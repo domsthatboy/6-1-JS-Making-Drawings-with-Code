@@ -11,17 +11,22 @@ void draw(){
   strokeWeight(3);
   
   //💡⬇️⬇️⬇️💡 Your Code For This Unit Goes Here
-  ellipse(50,50,100,80);
-  
-
+  ellipse(213,60,100,80);
+  ellipse(213,180,180,160);
+  ellipse(213,340,220,160);
+  ellipse(213,60,8,9);
+  ellipse(213,180,15,16)
+  ellipse(213,340,20,21)
+ 
 }
+
 
 //🟡Extra FUN Features Ms. Hall Added
 //Proceed with Caution (and Curiosity!)
 
 var fillR = 255;
 var fillG = 0;
-var fillB = 255;
+var fillB = 0;
 
 //🟡Mouse Pressed Procedue - Runs When Mouse is Pressed on Canvas
 void mousePressed(){
@@ -50,5 +55,11 @@ void keyPressed(){
     fillG = random(100,255);
     fillB = 0;
   }
+if(key == 'b' || key == 'B'){
+    fillR = 0;
+    fillG = 0;
+    fillB = random(100,255);
+}
+
 }
 
